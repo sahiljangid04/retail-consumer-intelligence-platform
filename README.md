@@ -460,7 +460,7 @@ Run the notebooks sequentially to reproduce the complete analytics workflow.
 
 <p align="left">
 
-<a href="http://linkedin.com/in/sahil-jangid-8105b0313">
+<a href="https://www.linkedin.com/in/sahil-jangid-45018a311/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
 </a>
 
