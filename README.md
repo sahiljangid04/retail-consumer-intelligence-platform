@@ -19,6 +19,8 @@
 
 Transforming raw marketplace data into actionable business insights through **Python, SQL, Customer Intelligence, and Power BI**.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/sahiljangid04/retail-consumer-intelligence-platform?utm_source=readme&utm_medium=badge)
+
 </div>
 
 ---
